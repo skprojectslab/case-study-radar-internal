@@ -1,11 +1,176 @@
 {
-  "run_at": "2026-12-03T07:08:53.404948+00:00",
+  "run_at": "2026-12-04T14:46:06.178854+00:00",
   "summary": {
     "sources": 7,
-    "discovered": 99,
+    "discovered": 81,
     "new": 0,
-    "updated": 0,
-    "errors": 0
+    "updated": 8,
+    "errors": 2
   },
-  "changes": []
+  "changes": [
+    {
+      "type": "ERROR",
+      "market": "Global",
+      "url": "https://www.soprasteria.com/newsroom/client-stories",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.com', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "Germany",
+        "source_domain": "soprasteria.de",
+        "source_url": "https://www.soprasteria.de/newsroom/success-stories",
+        "title": "Aerospace",
+        "description": "",
+        "url": "https://www.soprasteria.de/newsroom/success-stories",
+        "canonical_url": "https://www.soprasteria.de/newsroom/success-stories",
+        "language": "es",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-04T14:46:06.178854+00:00",
+        "content_hash": "732a8c1dc89c6295ff52d4447b8775285262019f68174d8c87d041befb013696",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    },
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "Germany",
+        "source_domain": "soprasteria.de",
+        "source_url": "https://www.soprasteria.de/newsroom/success-stories",
+        "title": "Nachgefragt!",
+        "description": "",
+        "url": "https://www.soprasteria.de/newsroom/interviews-nachgefragt",
+        "canonical_url": "https://www.soprasteria.de/newsroom/interviews-nachgefragt",
+        "language": "de",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-04T14:46:06.178854+00:00",
+        "content_hash": "fbca2eac89135a44c3dfe7323cd579f71f315abc384f66149ae74a70b7cbd45a",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    },
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "France",
+        "source_domain": "soprasteria.fr",
+        "source_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
+        "title": "Espace médias",
+        "description": "",
+        "url": "https://www.soprasteria.fr/espace-media",
+        "canonical_url": "https://www.soprasteria.fr/espace-media",
+        "language": "pt",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-04T14:46:06.178854+00:00",
+        "content_hash": "53157d3e2e842392d9773e592d14986db24d84a6bd4856937275a05818facfbf",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    },
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "France",
+        "source_domain": "soprasteria.fr",
+        "source_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
+        "title": "Actualités",
+        "description": "",
+        "url": "https://www.soprasteria.fr/services/conseil/actualites",
+        "canonical_url": "https://www.soprasteria.fr/services/conseil/actualites",
+        "language": "ca",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-04T14:46:06.178854+00:00",
+        "content_hash": "9bf5123f9ac17085b3b7e33114cd7a444efd388f8335a4b5f3b2d537ca1be58e",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    },
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "France",
+        "source_domain": "soprasteria.fr",
+        "source_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
+        "title": "Conditions générales",
+        "description": "",
+        "url": "https://www.soprasteria.fr/bas-de-page/conditions-generales",
+        "canonical_url": "https://www.soprasteria.fr/bas-de-page/conditions-generales",
+        "language": "fr",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-04T14:46:06.178854+00:00",
+        "content_hash": "04e465f8ea2fe906bc5e259480f70739cd5b76adea9146b27540cd805c342a38",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    },
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "Italy",
+        "source_domain": "soprasteria.it",
+        "source_url": "https://www.soprasteria.it/chi-siamo/storie-di-successo",
+        "title": "Digital Digest",
+        "description": "",
+        "url": "https://www.soprasteria.it/digital_digest_blog",
+        "canonical_url": "https://www.soprasteria.it/digital_digest_blog",
+        "language": "af",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-04T14:46:06.178854+00:00",
+        "content_hash": "a603859250e26cb9bf62726f99c362336ad989d92c5d35168bf416496a8e759a",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    },
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "Italy",
+        "source_domain": "soprasteria.it",
+        "source_url": "https://www.soprasteria.it/chi-siamo/storie-di-successo",
+        "title": "Newsroom",
+        "description": "",
+        "url": "https://www.soprasteria.it/newsroom",
+        "canonical_url": "https://www.soprasteria.it/newsroom",
+        "language": "af",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-04T14:46:06.178854+00:00",
+        "content_hash": "e6043c641af029d11ad2abe726de13566c2c5fe4858019f9bd14933b320937f6",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    },
+    {
+      "type": "ERROR",
+      "market": "Netherlands",
+      "url": "https://www.soprasteria.nl/newsroom/success-stories",
+      "error": "HTTPSConnectionPool(host='www.soprasteria.nl', port=443): Read timed out. (read timeout=30)"
+    },
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "Sweden",
+        "source_domain": "soprasteria.se",
+        "source_url": "https://www.soprasteria.se/kundreferenser/",
+        "title": "Säker och robust IT-drift för verksamheter där kraven är som högst",
+        "description": "Sopra Steria erbjuder managerade tjänster som hjälper företag att effektivisera och optimera sin IT-drift. Våra tjänster omfattar övervakning, support, och förvaltning av IT-miljöer, vilket frigör tid och resurser för kunderna att fokusera på sin kärnverksamhet. Med skräddarsydda lösningar säkerställer vi hög tillgänglighet, säkerhet och prestanda för IT-system, samt kontinuerlig förbättring genom proaktiv övervakning och modernisering.",
+        "url": "https://www.soprasteria.se/erbjudande/managed-services",
+        "canonical_url": "https://www.soprasteria.se/erbjudande/managed-services",
+        "language": "sv",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-04T14:46:06.178854+00:00",
+        "content_hash": "1dc6837796f06bda061bb75e6097738693f27f827fc27a8ef3a4d6040d8939ff",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    }
+  ]
 }
