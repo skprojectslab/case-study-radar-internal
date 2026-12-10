@@ -1,31 +1,11 @@
 {
-  "run_at": "2026-12-09T20:50:02.542086+00:00",
+  "run_at": "2026-12-10T22:33:35.957434+00:00",
   "summary": {
     "sources": 7,
     "discovered": 99,
     "new": 0,
-    "updated": 1,
+    "updated": 0,
     "errors": 0
   },
-  "changes": [
-    {
-      "type": "UPDATED",
-      "record": {
-        "market": "Global",
-        "source_domain": "soprasteria.com",
-        "source_url": "https://www.soprasteria.com/newsroom/client-stories",
-        "title": "Contact us",
-        "description": "The fields marked by an asterisk (*) are required",
-        "url": "https://www.soprasteria.com/footer/contact-us",
-        "canonical_url": "https://www.soprasteria.com/footer/contact-us",
-        "language": "en",
-        "categories": [],
-        "published_date": "",
-        "last_seen": "2026-12-09T20:50:02.542086+00:00",
-        "content_hash": "99f0bfbc231ffebc3fb8ec89b7afada2b63101bc3b2e126afe8d2e906b5d47d0",
-        "first_seen": "2026-09-21T07:12:07.412790+00:00",
-        "status": "UPDATED"
-      }
-    }
-  ]
+  "changes": []
 }
