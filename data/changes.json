@@ -1,31 +1,11 @@
 {
-  "run_at": "2026-12-22T13:55:29.505248+00:00",
+  "run_at": "2026-12-23T13:41:51.809304+00:00",
   "summary": {
     "sources": 7,
     "discovered": 99,
     "new": 0,
-    "updated": 1,
+    "updated": 0,
     "errors": 0
   },
-  "changes": [
-    {
-      "type": "UPDATED",
-      "record": {
-        "market": "France",
-        "source_domain": "soprasteria.fr",
-        "source_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
-        "title": "Espace médias",
-        "description": "Des programmes de plusieurs années réduits à quelques mois : l'OTAN accélère sur le warfighting cloud, première capacité en 2027.",
-        "url": "https://www.soprasteria.fr/espace-media",
-        "canonical_url": "https://www.soprasteria.fr/espace-media",
-        "language": "fr",
-        "categories": [],
-        "published_date": "",
-        "last_seen": "2026-12-22T13:55:29.505248+00:00",
-        "content_hash": "a12d80c815d1c081636ce32915b55bafbc6dc5c8da552712e8797e230d5eca01",
-        "first_seen": "2026-09-21T07:12:07.412790+00:00",
-        "status": "UPDATED"
-      }
-    }
-  ]
+  "changes": []
 }
