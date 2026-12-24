@@ -1,11 +1,31 @@
 {
-  "run_at": "2026-12-23T13:41:51.809304+00:00",
+  "run_at": "2026-12-24T13:46:49.157401+00:00",
   "summary": {
     "sources": 7,
     "discovered": 99,
     "new": 0,
-    "updated": 0,
+    "updated": 1,
     "errors": 0
   },
-  "changes": []
+  "changes": [
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "France",
+        "source_domain": "soprasteria.fr",
+        "source_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
+        "title": "Espace médias",
+        "description": "Le Cercle Pégase et Tadaweb analysent la dynamique de diffusion des contre-récits iraniens à la suite de l'attribution à Téhéran de la cyberattaque...",
+        "url": "https://www.soprasteria.fr/espace-media",
+        "canonical_url": "https://www.soprasteria.fr/espace-media",
+        "language": "fr",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2026-12-24T13:46:49.157401+00:00",
+        "content_hash": "bef8ff3d48af185fcf0d20144584bd496043403534990105c61de884b8248007",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    }
+  ]
 }
