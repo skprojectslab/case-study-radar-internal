@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-24T13:46:49.157401+00:00",
+  "run_at": "2026-12-25T13:40:06.869568+00:00",
   "summary": {
     "sources": 7,
     "discovered": 99,
@@ -15,14 +15,14 @@
         "source_domain": "soprasteria.fr",
         "source_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
         "title": "Espace médias",
-        "description": "Le Cercle Pégase et Tadaweb analysent la dynamique de diffusion des contre-récits iraniens à la suite de l'attribution à Téhéran de la cyberattaque...",
+        "description": "Passer SAP dans le cloud souverain dépasse le choix d’un hébergeur : données, architecture, coûts, IA et exigences nationales doivent être pensés dans une même trajectoire",
         "url": "https://www.soprasteria.fr/espace-media",
         "canonical_url": "https://www.soprasteria.fr/espace-media",
         "language": "fr",
         "categories": [],
         "published_date": "",
-        "last_seen": "2026-12-24T13:46:49.157401+00:00",
-        "content_hash": "bef8ff3d48af185fcf0d20144584bd496043403534990105c61de884b8248007",
+        "last_seen": "2026-12-25T13:40:06.869568+00:00",
+        "content_hash": "6f65c4ad5164180a51b16dbcd81a40de4492127d2c96eeebbe584f0a9c92c71e",
         "first_seen": "2026-09-21T07:12:07.412790+00:00",
         "status": "UPDATED"
       }
