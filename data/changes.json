@@ -1,31 +1,11 @@
 {
-  "run_at": "2026-12-25T13:40:06.869568+00:00",
+  "run_at": "2026-12-26T12:56:53.540925+00:00",
   "summary": {
     "sources": 7,
     "discovered": 99,
     "new": 0,
-    "updated": 1,
+    "updated": 0,
     "errors": 0
   },
-  "changes": [
-    {
-      "type": "UPDATED",
-      "record": {
-        "market": "France",
-        "source_domain": "soprasteria.fr",
-        "source_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
-        "title": "Espace médias",
-        "description": "Passer SAP dans le cloud souverain dépasse le choix d’un hébergeur : données, architecture, coûts, IA et exigences nationales doivent être pensés dans une même trajectoire",
-        "url": "https://www.soprasteria.fr/espace-media",
-        "canonical_url": "https://www.soprasteria.fr/espace-media",
-        "language": "fr",
-        "categories": [],
-        "published_date": "",
-        "last_seen": "2026-12-25T13:40:06.869568+00:00",
-        "content_hash": "6f65c4ad5164180a51b16dbcd81a40de4492127d2c96eeebbe584f0a9c92c71e",
-        "first_seen": "2026-09-21T07:12:07.412790+00:00",
-        "status": "UPDATED"
-      }
-    }
-  ]
+  "changes": []
 }
