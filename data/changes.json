@@ -1,11 +1,31 @@
 {
-  "run_at": "2027-01-01T14:53:58.205910+00:00",
+  "run_at": "2027-01-02T13:37:02.718218+00:00",
   "summary": {
     "sources": 7,
     "discovered": 99,
     "new": 0,
-    "updated": 0,
+    "updated": 1,
     "errors": 0
   },
-  "changes": []
+  "changes": [
+    {
+      "type": "UPDATED",
+      "record": {
+        "market": "France",
+        "source_domain": "soprasteria.fr",
+        "source_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
+        "title": "Conseil - Sopra Steria Next",
+        "description": "",
+        "url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
+        "canonical_url": "https://www.soprasteria.fr/services/conseil/nos-client-stories",
+        "language": "ro",
+        "categories": [],
+        "published_date": "",
+        "last_seen": "2027-01-02T13:37:02.718218+00:00",
+        "content_hash": "025cb7044cca35125c50d282792d942adf9329a104e4d00d77aa7436d73c5ed7",
+        "first_seen": "2026-09-21T07:12:07.412790+00:00",
+        "status": "UPDATED"
+      }
+    }
+  ]
 }
